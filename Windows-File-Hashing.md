@@ -9,12 +9,13 @@ There are times when you will not need to do this. If Windows shows you that a p
 A file hash cannot and will never tell you that a file is safe. All it does is tell you that it's the file you expect it to be. It's only as trustworthy as the person who gave you the file and the hash. While a malicious third party is ruled out, the hash can't prove that the first party, the author of the file, is trustworthy. If the file's author is malicious, a hash will only tell you that you have the expected piece of malware that the author intended to serve you. You have to decide for yourself whether or not you trust that person or group - there isn't any software to determine the trustworthiness of a human.
 
 # How to Hash a File # 
-In Windows, the easiest way to hash a file without requiring additional software is by using the CertUtil on the command line. This tutorial assumes you at least know how to navigate directories in the command line. If you don't at least know that much, you have no business typing in random commands you found on the internet.
+In Windows, the easiest way to hash a file without requiring additional software is by using the CertUtil on the command line. This tutorial assumes you at least know how to navigate directories in the command line.
 
 1. Press Win+R and type in "cmd," then press enter to get a command prompt.
-2. Navigate to the directory containing the file you want to hash
+2. Navigate to the directory containing the file you want to hash.
 3. Use the Certutil command. The syntax is `certUtil -hashfile <PATH_TO_FILE> <HASH_ALGORITHM>`
    For example, if you're hashing a file named Foo.exe with SHA256 (one of the best hash algorithms), you would type this:
-   `certUtil -hashfile Foo.exe sha512`
+   `certUtil -hashfile Foo.exe sha512` 
+   If the name is hard to type (lots of version numbers or gobbledegook), you can type part of it then press tab to autocomplete the rest. If it autocompletes the wrong filename, press tab repeatedly until you get the right one.
 4. The command line will print out a unique hash for the file.
 5. Compare the hash your command line spit out to the hash the file's author provided. If it matches, you have a genuine file.

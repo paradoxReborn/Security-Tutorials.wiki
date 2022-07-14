@@ -1,0 +1,1 @@
+All rights reserved. Do not copy or otherwise plagiarize these tutorials. You may post links to them anywhere.

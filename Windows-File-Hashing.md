@@ -16,6 +16,6 @@ In Windows, the easiest way to hash a file without requiring additional software
 3. Use the Certutil command. The syntax is `certUtil -hashfile <PATH_TO_FILE> <HASH_ALGORITHM>`
    For example, if you're hashing a file named Foo.exe with SHA256 (one of the best hash algorithms), you would type this:
    `certUtil -hashfile Foo.exe sha512` 
-* If the name is hard to type (lots of version numbers or gobbledegook), you can type part of it then press tab to autocomplete the rest. If it autocompletes the wrong filename, press tab repeatedly until you get the right one.
+3.a. If the name is hard to type (lots of version numbers or gobbledegook), you can type part of it then press tab to autocomplete the rest. If it autocompletes the wrong filename, press tab repeatedly until you get the right one.
 4. The command line will print out a unique hash for the file.
 5. Compare the hash your command line spit out to the hash the file's author provided. If it matches, you have a genuine file.

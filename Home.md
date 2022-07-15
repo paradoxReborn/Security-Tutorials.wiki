@@ -1,1 +1,1 @@
-Welcome to the Security-Tutorials wiki!
+Welcome to the Security-Tutorials wiki! Here, I will post a small collection of security-related tutorials aimed at your average tech-savvy user. I try to focus on sharing as much knowledge as I can in addition to teaching you how to do things. Cyber security isn't just a geek's game anymore - with more and more of our lives moving into the digital realm, it's something almost everyone should learn to appreciate.
